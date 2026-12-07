@@ -9,9 +9,9 @@ return [
     //  返回码
     'code' => [
         //  成功返回码
-        'success' => getenv('SUCCESS_CODE'),
+        'success' => (int)getenv('SUCCESS_CODE'),
         //  失败返回码
-        'error' => getenv('ERROR_CODE'),
+        'error' => (int)getenv('ERROR_CODE'),
     ],
     //  异常处理驱动
     'exception'=>'\\support\\exception\\AppException',
