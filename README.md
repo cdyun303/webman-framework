@@ -128,7 +128,11 @@ webman/                                   部署目录
 ├── runtime                               应用的运行时目录，需要可写权限
 ├── vendor                                composer安装的第三方类库目录
 ├── support                               全局配置类库目录
-│   ├── exception.php                     异常类目录  
+│   ├── base                              基础类目录(供项目中各应用继承)
+│   │   ├── BaseController.php            基础控制器类(可自定义全局方法、属性等)
+│   │   ├── BaseModel.php                 基础模型类(根据使用的Composer模型库，需自行完善)
+│   │   └── BaseValidate.php              基础验证类(根据使用的Composer验证器库，需自行完善)
+│   ├── exception                         异常类目录
 │   │   ├── AppException.php              全局应用异常
 │   │   └── AppHandler.php                应用异常处理类    
 │   ├── middleware                        中间件类目录
