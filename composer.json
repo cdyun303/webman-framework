@@ -7,7 +7,7 @@
   ],
   "homepage": "https://www.workerman.net",
   "license": "MIT",
-  "description": "基于 webman 开发框架.",
+  "description": "一个基于Webman框架的快速开发模板，专为数据处理类项目设计。它提供了一套完整的项目结构和常用功能，帮助开发者快速构建高性能的PHP应用。",
   "authors": [
     {
       "name": "cdyun",
